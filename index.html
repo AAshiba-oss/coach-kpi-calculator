@@ -65,6 +65,7 @@
     details summary::-webkit-details-marker{display:none}
     details summary:before{content:"▸";transition:transform .2s}
     details[open] summary:before{transform:rotate(90deg)}
+    #leaveDetails:not([open]) > .leave-form{display:none!important}
     .leave-form{margin-top:16px;padding:13px;border:1px solid var(--soft-line);border-radius:16px;background:rgba(255,255,255,.025)}
     .leave-form .input{margin-top:5px}
     .leave-dates{display:grid;grid-template-columns:1fr 1fr;gap:9px}
@@ -227,7 +228,7 @@
           <div><label class="label" for="sick">Больничный, дни</label><input class="input small-input" id="sick" type="number" min="0" value="0"></div>
         </div>
         <details id="leaveDetails"><summary>Добавить отпуск / больничный</summary>
-          <div class="leave-form">
+          <div class="leave-form" data-html2canvas-ignore="true">
             <div class="field"><label class="label" for="leaveType">Тип отсутствия</label><select class="input" id="leaveType"><option value="vacation">Отпуск</option><option value="sick">Больничный</option></select></div>
             <div class="leave-dates"><div><label class="label" for="leaveStart">С</label><input class="input" id="leaveStart" type="date"></div><div><label class="label" for="leaveEnd">По</label><input class="input" id="leaveEnd" type="date"></div></div>
             <button class="muted-button" id="addLeave" type="button">Добавить период</button>
@@ -294,7 +295,7 @@
         <div class="calc-row featured"><span>KPI Bonus</span><strong id="bonusSmall">$75</strong></div>
       </section>
     </div>
-    <div class="actions"><button id="reset" type="button" class="action secondary">Сбросить месяц</button><button id="savePng" class="action" type="button">Сохранить PNG</button></div>
+    <div class="actions" data-html2canvas-ignore="true"><button id="reset" type="button" class="action secondary">Сбросить месяц</button><button id="savePng" class="action" type="button">Сохранить PNG</button></div>
   </main>
   <div class="footer">Coach KPI Calculator · Jayden · Данные хранятся только в этом браузере</div>
 </div>
